@@ -17,7 +17,7 @@ Reference1 -> Internet draft -
 https://tools.ietf.org/html/draft-balasubramanian-iccrg-ledbatplusplus-00
 
 Set of enhancements from LEDBAT to LEDBAT++
-1)Latecomer advantage
+1)Latecomer advantage.
 2)Inter-LEDBAT fairness
 3)Latency drift
 4)Low latency competition
