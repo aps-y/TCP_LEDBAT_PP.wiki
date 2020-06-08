@@ -30,10 +30,9 @@ Mechanisms of LEDBAT++
 4)Initial and periodic slowdown
 5)Use of Round Trip Time instead of one-way delay
 
-
+Reference2 -> Git Repo - https://github.com/silviov/TCP-LEDBAT
 
 Our Implementations - 
-Reference2 -> Git Repo - https://github.com/silviov/TCP-LEDBAT
 
 1) We have made 'Reference2' repository to be compatible with kernel versions i.e. 5.3.x and 
    below which was only supported till 3.3.x.
