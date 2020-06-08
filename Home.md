@@ -1,5 +1,3 @@
-Welcome to the TCP_LEDBAT_PP wiki!
-
 # TCP LEDBAT
 Low Extra Delay Background Transport
 
