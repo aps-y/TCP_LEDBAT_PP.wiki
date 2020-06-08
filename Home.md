@@ -34,7 +34,19 @@ Reference2 -> Git Repo - https://github.com/silviov/TCP-LEDBAT
 
 Our Implementations - 
 
-1) We have made 'Reference2' repository to be compatible with kernel versions i.e. 5.3.x and 
-   below which was only supported till 3.3.x.
+1) Added new global variables ledbat_pp_constant_num, ledbat_pp_constant_den, and min_cwnd
 
-2) 
+2) Updated struct ledbat - added new variables first_ss, next_slowdown, slowdown_start
+
+3) Added a new state to enum tcp_ledbat_state - LEDBAT_SLOWDOWN
+
+4) Implemented a modified slow_start function - tcp_ledbat_slow_start()
+
+5) Made the necessary changes in cwnd calculations.
+
+6) Implemented slowdown phase for TCP-LEDBAT++
+
+
+-> Using the function tcp_in_slow_start() to check if tcp will go into slow start or not.
+
+
